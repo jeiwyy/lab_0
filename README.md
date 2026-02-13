@@ -11,4 +11,6 @@
 
 ### Тестирование
 
+<img width="1277" height="634" alt="изображение" src="https://github.com/user-attachments/assets/4caa8c2f-ee2f-4918-af64-f980df6e0417" />
+
 несколько скриншотов с разными входными данными
